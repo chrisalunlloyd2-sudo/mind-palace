@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:13:29.263530+00:00",
+  "generated_at": "2026-11-28T18:11:48.966652+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -432,7 +432,8 @@
           "server.py"
         ],
         "folders": [
-          "E2E_Final_Test"
+          "E2E_Final_Test",
+          "todo"
         ]
       }
     },
@@ -527,7 +528,8 @@
         ],
         "folders": [
           "Flappy_bird_except_python_and",
-          "platform"
+          "platform",
+          "todo"
         ]
       }
     },
@@ -608,7 +610,8 @@
         ],
         "folders": [
           "src",
-          "tests"
+          "tests",
+          "todo"
         ]
       }
     },
@@ -682,6 +685,7 @@
         "folders": [
           "__pycache__",
           "skills",
+          "todo",
           "training_lab",
           "training_sandbox"
         ]
@@ -763,7 +767,8 @@
           "agy-cli-go",
           "build_staging",
           "genetic_flow",
-          "tmp_extract"
+          "tmp_extract",
+          "todo"
         ]
       }
     },
@@ -822,7 +827,8 @@
           "agy-cli-go",
           "genetic_flow",
           "src",
-          "tmp_extract"
+          "tmp_extract",
+          "todo"
         ]
       }
     },
