@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:11:48.966652+00:00",
+  "generated_at": "2026-11-29T00:29:16.771568+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -328,9 +328,11 @@
         "wing": "west",
         "files": [
           "README.md",
+          "benjamin-moore.html",
           "blog.html",
           "index.html",
           "leduc.html",
+          "maple-grades.html",
           "products.html",
           "robots.txt",
           "sherwood-park.html",
