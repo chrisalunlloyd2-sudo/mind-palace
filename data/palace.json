@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:13:19.421910+00:00",
+  "generated_at": "2026-12-06T18:11:13.251785+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -2724,6 +2724,32 @@
       }
     },
     {
+      "id": "repo:viper-quorum-book",
+      "type": "repo_room",
+      "label": "viper-quorum-book",
+      "payload": {
+        "name": "viper-quorum-book",
+        "description": "Live, self-updating textbook of the Viper hive's quorum gates",
+        "url": "https://github.com/chrisalunlloyd2-sudo/viper-quorum-book",
+        "language": "Python",
+        "stars": 0,
+        "updated": "2026-12-06",
+        "created": "2026-12-06",
+        "private": false,
+        "owner": "chrisalunlloyd2-sudo",
+        "category": "Core Systems",
+        "wing": "west",
+        "files": [
+          "book_miner.py",
+          "generate.py",
+          "scribe.py"
+        ],
+        "folders": [
+          "docs"
+        ]
+      }
+    },
+    {
       "id": "repo:wip-quantum-asm",
       "type": "repo_room",
       "label": "wip-quantum-asm",
@@ -3197,6 +3223,12 @@
     },
     {
       "source": "wing:west",
+      "target": "repo:viper-quorum-book",
+      "type": "door",
+      "weight": 1
+    },
+    {
+      "source": "wing:west",
       "target": "repo:wip-quantum-asm",
       "type": "door",
       "weight": 1
@@ -3216,7 +3248,7 @@
   ],
   "spawn": "atrium:main",
   "wing_counts": {
-    "west": 41,
+    "west": 42,
     "east": 13,
     "north": 4,
     "south": 8
