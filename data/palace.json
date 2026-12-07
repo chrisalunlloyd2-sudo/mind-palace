@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:28:18.806563+00:00",
+  "generated_at": "2026-12-07T06:24:27.800431+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1735,7 +1735,6 @@
           "backup-to-usb.sh",
           "build-installer.sh",
           "build-warm-installer.sh",
-          "dependency-reduced-pom.xml",
           "deploy_patch.ps1",
           "e2e.sh",
           "evolve-ctl.sh",
