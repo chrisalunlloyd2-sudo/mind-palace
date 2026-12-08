@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:25:06.996604+00:00",
+  "generated_at": "2026-12-08T06:17:40.025872+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1137,6 +1137,7 @@
           "ArchivalMoe_docx.md",
           "TEST_INFRA.md",
           "TEST_READY.md",
+          "ViperCli",
           "aegis_stabilization_report.md",
           "chat_kernels.py",
           "desktop_moe_orchestrator.py",
@@ -1148,7 +1149,8 @@
           "start_services.bat",
           "start_services.ps1",
           "start_services.py",
-          "system_scan_report.kqml"
+          "system_scan_report.kqml",
+          "talon-gate.zip"
         ],
         "folders": [
           "AGENT_SQUIGLY",
@@ -1156,10 +1158,17 @@
           "BDI_FSM_AGENT",
           "MoeGUI",
           "_backups",
+          "backups",
           "data",
           "logs",
           "py4qwhip",
-          "tests"
+          "sims1337-import",
+          "tests",
+          "viper-java",
+          "viper-rs",
+          "viper-scripts",
+          "voicehex_stage2",
+          "vphone"
         ]
       }
     },
@@ -2739,12 +2748,17 @@
         "category": "Core Systems",
         "wing": "west",
         "files": [
+          "book_backup.py",
           "book_miner.py",
+          "editions.py",
+          "end_named.py",
           "generate.py",
+          "run_suite.py",
           "scribe.py"
         ],
         "folders": [
-          "docs"
+          "docs",
+          "tests"
         ]
       }
     },
