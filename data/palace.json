@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:32:57.545341+00:00",
+  "generated_at": "2026-12-14T06:28:17.634979+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1107,10 +1107,13 @@
           "real-gui.png",
           "style.css",
           "swarm-hub.png",
+          "swarm.html",
+          "swarm_state.json",
           "vote_data.json"
         ],
         "folders": [
           "analytics",
+          "blocks",
           "js",
           "reviews",
           "scripts"
