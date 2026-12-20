@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:09:44.948339+00:00",
+  "generated_at": "2026-12-20T00:23:45.033396+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1084,9 +1084,9 @@
         "name": "living-ascii-art",
         "description": "Living ASCII art from news headlines with rainbow fade animations",
         "url": "https://github.com/chrisalunlloyd2-sudo/living-ascii-art",
-        "language": "JavaScript",
+        "language": "HTML",
         "stars": 0,
-        "updated": "2026-11-10",
+        "updated": "2026-12-19",
         "created": "2026-07-11",
         "private": false,
         "owner": "chrisalunlloyd2-sudo",
@@ -1098,11 +1098,13 @@
           "WALKTHROUGHS.md",
           "agent-bridge-dashboard.html",
           "app.js",
+          "art.json",
           "ascii_art.js",
           "bridge_state.json",
           "daily_feature.json",
           "data.json",
           "index.html",
+          "index.json",
           "models.json",
           "real-gui.png",
           "style.css",
