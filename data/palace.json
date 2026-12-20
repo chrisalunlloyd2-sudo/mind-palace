@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:11:44.400013+00:00",
+  "generated_at": "2026-12-20T18:10:27.632920+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -329,9 +329,17 @@
         "files": [
           "README.md",
           "benjamin-moore.html",
+          "blog-clis-all-in-one-tool.html",
+          "blog-playing-field.html",
           "blog.html",
+          "boardgames.html",
+          "cli-living-ascii-art.html",
+          "clis.html",
+          "distributed-inference.html",
+          "donate.html",
           "index.html",
           "leduc.html",
+          "made.html",
           "maple-grades.html",
           "products.html",
           "robots.txt",
