@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:09:47.461790+00:00",
+  "generated_at": "2026-12-27T00:24:52.120599+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -962,42 +962,6 @@
         "folders": [
           "docs",
           "qwen"
-        ]
-      }
-    },
-    {
-      "id": "repo:JRM",
-      "type": "repo_room",
-      "label": "JRM",
-      "payload": {
-        "name": "JRM",
-        "description": "",
-        "url": "https://github.com/chrisalunlloyd2-sudo/JRM",
-        "language": "Java",
-        "stars": 0,
-        "updated": "2026-09-10",
-        "created": "2026-05-24",
-        "private": false,
-        "owner": "chrisalunlloyd2-sudo",
-        "category": "Active Projects",
-        "wing": "west",
-        "files": [
-          "APKBUILD.md",
-          "BLUEPRINT.md",
-          "CHANGELOG.md",
-          "README.md",
-          "ROADMAP.md",
-          "TASKS.md",
-          "TEST_LIST.md",
-          "docker-compose.yml",
-          "pom.xml"
-        ],
-        "folders": [
-          "api",
-          "core",
-          "domain",
-          "security",
-          "tests"
         ]
       }
     },
@@ -2453,89 +2417,6 @@
       }
     },
     {
-      "id": "repo:SimsMerged",
-      "type": "repo_room",
-      "label": "SimsMerged",
-      "payload": {
-        "name": "SimsMerged",
-        "description": "",
-        "url": "https://github.com/chrisalunlloyd2-sudo/SimsMerged",
-        "language": "Python",
-        "stars": 0,
-        "updated": "2026-08-01",
-        "created": "2026-05-15",
-        "private": false,
-        "owner": "chrisalunlloyd2-sudo",
-        "category": "Active Projects",
-        "wing": "west",
-        "files": [
-          "1000_STEPS_GENESIS.md",
-          "AGENT_AUTOMATION_PLAN.md",
-          "ASCII_PROJECT_MAP.txt",
-          "AUTONOMOUS_PULSE.json",
-          "BOOT_STATE.md",
-          "Blueprint.md",
-          "CHANGELOG.md",
-          "CODE_OF_CONDUCT.md",
-          "CONTRIBUTING.md",
-          "DARWINIAN_SPECS.md",
-          "ENTERPRISE_MANIFESTO.md",
-          "ENTERPRISE_MASTER_PLAN.md",
-          "FAQ.md",
-          "FEATURE_LOGIC_TABLE.md",
-          "GEMINI.md",
-          "GITHUB_PROTECTION_GAME_PLAN.md",
-          "GIT_LOG.txt",
-          "GRAND_MASTER_PLAN.md.20260525_024403.mut",
-          "GRAND_MASTER_PLAN.md.20260525_024504.mut",
-          "GRAND_MASTER_PLAN.md.20260525_024610.mut",
-          "GRAND_MASTER_PLAN.md.20260525_024709.mut",
-          "GRAND_MASTER_PLAN.md.20260525_024806.mut",
-          "GRAND_MASTER_PLAN.md.20260525_024908.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025020.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025123.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025218.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025311.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025414.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025522.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025632.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025730.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025822.mut",
-          "GRAND_MASTER_PLAN.md.20260525_025927.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030025.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030125.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030221.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030322.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030420.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030528.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030635.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030750.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030846.mut",
-          "GRAND_MASTER_PLAN.md.20260525_030951.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031112.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031214.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031315.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031431.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031529.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031628.mut",
-          "GRAND_MASTER_PLAN.md.20260525_031809.mut"
-        ],
-        "folders": [
-          "JavaFX_GUI",
-          "SSD_SANDBOX",
-          "SimAgentCity",
-          "agent_sandboxes",
-          "assets",
-          "backend",
-          "build_scripts",
-          "city_workspace",
-          "database",
-          "docs",
-          "frontend"
-        ]
-      }
-    },
-    {
       "id": "repo:sovereign-analytics",
       "type": "repo_room",
       "label": "sovereign-analytics",
@@ -2997,12 +2878,6 @@
     },
     {
       "source": "wing:west",
-      "target": "repo:JRM",
-      "type": "door",
-      "weight": 1
-    },
-    {
-      "source": "wing:west",
       "target": "repo:Kernel_Pedagogy",
       "type": "door",
       "weight": 1
@@ -3201,12 +3076,6 @@
     },
     {
       "source": "wing:west",
-      "target": "repo:SimsMerged",
-      "type": "door",
-      "weight": 1
-    },
-    {
-      "source": "wing:west",
       "target": "repo:sovereign-analytics",
       "type": "door",
       "weight": 1
@@ -3274,7 +3143,7 @@
   ],
   "spawn": "atrium:main",
   "wing_counts": {
-    "west": 42,
+    "west": 40,
     "east": 13,
     "north": 4,
     "south": 8
