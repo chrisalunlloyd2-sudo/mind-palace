@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:24:52.120599+00:00",
+  "generated_at": "2026-12-27T06:14:10.105031+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1715,6 +1715,7 @@
           "ROADMAP.md",
           "ROADMAP_3MONTH.md",
           "SUCCESS_METRICS.md",
+          "TASKS.md",
           "UNFINISHED_BUSINESS.md",
           "WORLD_FINISHER_PLAN.md",
           "avatar.json",
@@ -2297,11 +2298,13 @@
           "LAUNCH_GUI.ps1",
           "PHASES.md",
           "README.md",
+          "ROADMAP.md",
           "RUN_GUI.bat",
           "RUN_PLAYERGRID.bat",
           "RUN_PLAYERGRID_FIXED.bat",
           "SIMS1337_HEADER.png",
           "SIMS1337_White_Paper.md",
+          "TASKS.md",
           "godhand.png",
           "guardian.bat",
           "index.html",
