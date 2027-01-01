@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:12:55.666254+00:00",
+  "generated_at": "2027-01-01T18:10:21.534090+00:00",
   "nodes": [
     {
       "id": "atrium:main",
@@ -1072,12 +1072,14 @@
           "app.js",
           "art.json",
           "ascii_art.js",
+          "bridge_result.json",
           "bridge_state.json",
           "daily_feature.json",
           "data.json",
           "index.html",
           "index.json",
           "models.json",
+          "query_index.json",
           "real-gui.png",
           "style.css",
           "swarm-hub.png",
